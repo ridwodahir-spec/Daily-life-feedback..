@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Life Feedback & About</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #c2e9fb, #a1c4fd);
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* Tabs container */
+    .tabs {
+      max-width: 600px;
+      margin: 40px auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+      overflow: hidden;
+    }
+
+    /* Tab buttons */
+    .tab-buttons {
+      display: flex;
+    }
+
+    .tab-buttons label {
+      flex: 1;
+      padding: 15px;
+      text-align: center;
+      cursor: pointer;
+      background: #1e90ff;
+      color: white;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .tab-buttons label:hover {
+      background: #0f78d1;
+    }
+
+    /* Hide the radio inputs */
+    input[name="tab"] {
+      display: none;
+    }
+
+    /* Tab content */
+    .tab-content {
+      padding: 25px;
+      display: none;
+    }
+
+    /* Show content when tab is checked */
+    #feedback-tab:checked ~ .tab-content-feedback,
+    #about-tab:checked ~ .tab-content-about {
+      display: block;
+    }
+
+    /* Content styling */
+    textarea, select {
+      width: 100%;
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+      font-size: 16px;
+    }
+
+    button {
+      margin-top: 10px;
+      width: 100%;
+      padding: 12px;
+      background: #1e90ff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #0f78d1;
+    }
+
+    .highlight {
+      color: #1e90ff;
+      font-weight: bold;
+    }
+
+    p {
+      color: #555;
+      font-size: 16px;
+      margin: 10px 0;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="tabs">
+    <!-- Tab Buttons -->
+    <div class="tab-buttons">
+      <label for="feedback-tab">Feedback</label>
+      <label for="about-tab">About</label>
+    </div>
+
+    <!-- Radio buttons to control tabs -->
+     <!-- Radio buttons (ka hor content) -->
+<input type="radio" id="feedback-tab" name="tab" checked>
+<input type="radio" id="about-tab" name="tab">
+  <!-- Feedback content -->
+<div class="tab-content tab-content-feedback"></div>
+
+<!-- About content -->
+<div class="tab-content tab-content-about">   <p><strong>Name:</strong> Ridwo Dahir Maxamed</p>
+      <p><strong>ID:</strong> <span class="highlight">C6240097</span></p>
+      <p>Welcome to my personal page!</p></div>
+    <!-- Feedback Content -->
+     <div class="tab-content tab-content-feedback">
+      <h2>Daily Life Feedback</h2>
+<!-- Mood -->
+  <select id="mood">
+    <option value="">-- Choose your mood --</option>
+    <option value="Happy">Happy</option>
+    <option value="Sad">Sad</option>
+    <option value="Normal">Normal</option>
+  </select>
+
+  <!-- Feedback text -->
+  <textarea id="feedbackText" placeholder="Write your feedback..."></textarea>
+
+  <!-- Send button -->
+  <button id="sendBtn">Send Feedback</button>
+
+  <!-- Result message -->
+  <p id="result"></p>
+</div>
+  
+    
+     
+    </div>
+<!-- About Content -->
+    <div class="tab-content tab-content-about">
+      <h2>About Me</h2>
+      <p><strong>Name:</strong> Ridwo Dahir Maxamed</p>
+      <p><strong>ID:</strong> <span class="highlight">C6240097</span></p>
+      <p>Welcome to my personal page!</p>
+    </div>
+  </div>
+    <script src="h.js"> </script>
+
+</body>
+</html>
+
